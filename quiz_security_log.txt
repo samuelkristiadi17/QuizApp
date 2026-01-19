@@ -1,0 +1,50 @@
+2025-05-10 21:53:59 - Attempt to leave quiz: Java Basics - Warning #3
+2025-05-10 21:54:05 - Attempt to leave quiz: Java Basics - Warning #3
+2025-05-10 21:54:06 - Attempt to leave quiz: Java Basics - Warning #4
+2025-05-10 21:54:07 - Attempt to leave quiz: Java Basics - Warning #5
+2025-05-10 21:54:08 - Attempt to leave quiz: Java Basics - Warning #5
+2025-05-10 21:54:36 - Attempt to leave quiz: Java Basics - Warning #7
+2025-05-10 21:54:36 - Attempt to leave quiz: Java Basics - Warning #8
+2025-05-10 21:54:39 - Attempt to leave quiz: Java Basics - Warning #9
+2025-05-10 21:54:40 - Attempt to leave quiz: Java Basics - Warning #9
+2025-05-10 22:13:53 - Attempt to leave quiz: Web dev - Warning #1
+2025-05-10 22:13:54 - Attempt to leave quiz: Web dev - Warning #2
+2025-05-10 22:13:55 - Attempt to leave quiz: Web dev - Warning #3
+2025-05-10 22:13:55 - QUIZ TERMINATED: Web dev - Due to 3 security violations
+2025-05-10 23:43:59 - Attempt to leave quiz: Basic Mathematics - Warning #1
+2025-05-10 23:44:00 - Attempt to leave quiz: Basic Mathematics - Warning #2
+2025-05-10 23:44:00 - Attempt to leave quiz: Basic Mathematics - Warning #3
+2025-05-10 23:44:00 - QUIZ TERMINATED: Basic Mathematics - Due to 3 security violations
+2025-05-12 19:52:50 - Attempt to leave quiz: Web dev - Warning #1
+2025-05-12 19:52:52 - Attempt to leave quiz: Web dev - Warning #2
+2025-05-12 19:52:52 - Attempt to leave quiz: Web dev - Warning #3
+2025-05-12 19:52:52 - QUIZ TERMINATED: Web dev - Due to 3 security violations
+2025-05-12 20:11:55 - Attempt to leave quiz: Web dev - Warning #3
+2025-05-12 20:11:55 - QUIZ TERMINATED: Web dev - Due to 3 security violations
+2025-05-12 20:11:55 - Attempt to leave quiz: Web dev - Warning #4
+2025-05-12 20:11:55 - QUIZ TERMINATED: Web dev - Due to 4 security violations
+2025-05-12 20:11:59 - Attempt to leave quiz: Web dev - Warning #4
+2025-05-12 20:11:59 - QUIZ TERMINATED: Web dev - Due to 4 security violations
+2025-05-12 20:11:59 - Attempt to leave quiz: Web dev - Warning #4
+2025-05-12 20:11:59 - QUIZ TERMINATED: Web dev - Due to 4 security violations
+2025-05-12 20:12:29 - Attempt to leave quiz: Web dev - Warning #2
+2025-05-12 20:12:29 - Attempt to leave quiz: Web dev - Warning #3
+2025-05-12 20:12:29 - QUIZ TERMINATED: Web dev - Due to 3 security violations
+2025-05-12 20:12:31 - Attempt to leave quiz: Web dev - Warning #3
+2025-05-12 20:12:31 - QUIZ TERMINATED: Web dev - Due to 3 security violations
+2025-05-12 20:27:36 - KEY_COMBINATION - Attempt to leave quiz: Web dev - Warning #1
+2025-05-12 20:27:36 - FOCUS_LOST - Attempt to leave quiz: Web dev - Warning #2
+2025-05-12 20:27:42 - FOCUS_LOST - Attempt to leave quiz: Web dev - Warning #3
+2025-05-12 20:27:42 - QUIZ TERMINATED: Web dev - Due to 3 security violations
+2025-05-12 20:27:42 - FOCUS_LOST - Attempt to leave quiz: Web dev - Warning #3
+2025-05-12 20:27:42 - QUIZ TERMINATED: Web dev - Due to 3 security violations
+2025-05-12 20:27:57 - KEY_COMBINATION - Attempt to leave quiz: Web dev - Warning #4
+2025-05-12 20:27:57 - QUIZ TERMINATED: Web dev - Due to 4 security violations
+2025-05-12 20:27:57 - KEY_COMBINATION - Attempt to leave quiz: Web dev - Warning #4
+2025-05-12 20:27:57 - QUIZ TERMINATED: Web dev - Due to 4 security violations
+2025-05-12 20:27:57 - FOCUS_LOST - Attempt to leave quiz: Web dev - Warning #1
+2025-05-12 20:28:02 - FOCUS_LOST - Attempt to leave quiz: Web dev - Warning #2
+2025-05-12 20:28:06 - FOCUS_LOST - Attempt to leave quiz: Web dev - Warning #3
+2025-05-12 20:28:06 - QUIZ TERMINATED: Web dev - Due to 3 security violations
+2025-05-12 20:28:06 - FOCUS_LOST - Attempt to leave quiz: Web dev - Warning #3
+2025-05-12 20:28:06 - QUIZ TERMINATED: Web dev - Due to 3 security violations
